@@ -1,0 +1,8 @@
+opencv-python
+numpy
+pycryptodomex
+PyQt6
+scapy
+moviepy
+pydub
+graphviz
